@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "game": "stone-nim",
+  "gameVersion": "1.0.0",
+  "at": "2026-12-30T00:23:09.483Z",
+  "scope": "full",
+  "status": "PASS",
+  "suites": {
+    "packageSafety": {
+      "status": "PASS",
+      "summary": "Package inventory and entry checked",
+      "details": {
+        "problems": [],
+        "portfolio": true
+      }
+    },
+    "assets": {
+      "status": "PASS",
+      "summary": "2 asset files (generated 1, made 1)",
+      "details": {
+        "problems": [],
+        "notes": [
+          "2 asset files (generated 1, made 1)"
+        ],
+        "stats": {
+          "files": 2,
+          "pixelFiles": 0,
+          "bySource": {
+            "generated": 1,
+            "made": 1
+          }
+        }
+      }
+    },
+    "player": {
+      "status": "PASS",
+      "summary": "Repeated visible input transitions on each declared platform",
+      "details": {
+        "mode": "finite",
+        "profiles": [
+          {
+            "platform": "desktop",
+            "errors": [],
+            "runs": [
+              [
+                {
+                  "step": 0,
+                  "observed": "取走 3 颗",
+                  "hash": "cf435fcc"
+                },
+                {
+                  "step": 1,
+                  "observed": "电脑从第一行取走了 2 颗",
+                  "hash": "34a7264e"
+                },
+                {
+                  "step": 2,
+                  "observed": "点击一颗石头，选中它和右侧所有石头",
+                  "hash": "64a3884e"
+                }
+              ],
+              [
+                {
+                  "step": 0,
+                  "observed": "取走 3 颗",
+                  "hash": "cf435fcc"
+                },
+                {
+                  "step": 1,
+                  "observed": "电脑从第一行取走了 2 颗",
+                  "hash": "34a7264e"
+                },
+                {
+                  "step": 2,
+                  "observed": "点击一颗石头，选中它和右侧所有石头",
+                  "hash": "64a3884e"
+                }
+              ]
+            ],
+            "start": {
+              "variance": 3136.126288029129,
+              "colors": 158,
+              "hash": "26d9abf0"
+            }
+          },
+          {
+            "platform": "phone",
+            "errors": [],
+            "runs": [
+              [
+                {
+                  "step": 0,
+                  "observed": "取走 3 颗",
+                  "hash": "5843b19b"
+                },
+                {
+                  "step": 1,
+                  "observed": "电脑从第一行取走了 2 颗",
+                  "hash": "f962271d"
+                },
+                {
+                  "step": 2,
+                  "observed": "点击一颗石头，选中它和右侧所有石头",
+                  "hash": "459f0938"
+                }
+              ],
+              [
+                {
+                  "step": 0,
+                  "observed": "取走 3 颗",
+                  "hash": "5843b19b"
+                },
+                {
+                  "step": 1,
+                  "observed": "电脑从第一行取走了 2 颗",
+                  "hash": "f962271d"
+                },
+                {
+                  "step": 2,
+                  "observed": "点击一颗石头，选中它和右侧所有石头",
+                  "hash": "459f0938"
+                }
+              ]
+            ],
+            "start": {
+              "variance": 3281.4629756416834,
+              "colors": 152,
+              "hash": "b30e0689"
+            }
+          },
+          {
+            "platform": "tablet",
+            "errors": [],
+            "runs": [
+              [
+                {
+                  "step": 0,
+                  "observed": "取走 3 颗",
+                  "hash": "b3200b1f"
+                },
+                {
+                  "step": 1,
+                  "observed": "电脑从第一行取走了 2 颗",
+                  "hash": "47995eca"
+                },
+                {
+                  "step": 2,
+                  "observed": "点击一颗石头，选中它和右侧所有石头",
+                  "hash": "c0a98347"
+                }
+              ],
+              [
+                {
+                  "step": 0,
+                  "observed": "取走 3 颗",
+                  "hash": "17ac7cd9"
+                },
+                {
+                  "step": 1,
+                  "observed": "电脑从第一行取走了 2 颗",
+                  "hash": "47995eca"
+                },
+                {
+                  "step": 2,
+                  "observed": "点击一颗石头，选中它和右侧所有石头",
+                  "hash": "c0a98347"
+                }
+              ]
+            ],
+            "start": {
+              "variance": 4258.089226965218,
+              "colors": 142,
+              "hash": "4558cfc3"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "digest": "sha256:d777d16773dc16ed6eeac1c89b02c2c5ec28a206298b43b63f24e7b1cefd0c6c",
+  "evidenceDigest": "sha256:b2f171b99b9570577268f57e3bff6327f53c407997090dcdc985034e1c8bb5cd",
+  "profile": "portfolio",
+  "buildDigest": "sha256:dafdc9d06269f442d504f48e575c18811b2ed6479579906a9b3dec39d73bfb62",
+  "runtimeDigest": "10237af63de6e124337fdb309f44d4411de818a2ccdaf91594696b4debb1f6c8",
+  "evidenceSet": {
+    "id": "basic:player",
+    "version": 1,
+    "buildDigest": "sha256:dafdc9d06269f442d504f48e575c18811b2ed6479579906a9b3dec39d73bfb62"
+  },
+  "qualifications": {
+    "safety": "PASS",
+    "playability": "PASS",
+    "review": "PENDING",
+    "capabilities": {
+      "agents": "NOT_APPLICABLE",
+      "environment": "NOT_APPLICABLE",
+      "determinism": "NOT_APPLICABLE",
+      "training": "NOT_APPLICABLE",
+      "harness": "NOT_APPLICABLE",
+      "teaching": "NOT_APPLICABLE",
+      "audio": "NOT_APPLICABLE"
+    }
+  },
+  "level": "basic",
+  "admissionProblems": [],
+  "notVerified": "Not verified\nBasic quality checks package safety, licensing and the player path. Human and independent experience review were not performed. Agent, training, determinism, environment, teaching, audio and advanced Harness capabilities are not certified. Additional capabilities need separate evidence; unmeasured claims receive no badge. This report does not establish original mechanics, visual preference, human learning or long-session quality.",
+  "basicEvidence": {
+    "version": 1,
+    "buildDigest": "sha256:dafdc9d06269f442d504f48e575c18811b2ed6479579906a9b3dec39d73bfb62",
+    "files": [
+      {
+        "path": "qa/shots/player-desktop-0-0.png",
+        "sha256": "92f18be5f8ac35c8ebbd9e8b934092b3ff753255d6b6e8ece9bc32db0eec1d4f"
+      },
+      {
+        "path": "qa/shots/player-desktop-0-1.png",
+        "sha256": "ddad2574a807ed7aeb3f6fb6a18ae39a7b16bf85d9e7f6c58da5ad879f6ce632"
+      },
+      {
+        "path": "qa/shots/player-desktop-0-2.png",
+        "sha256": "7b75b56b0096e7032ca7b854a9cf30dc4771fea715188e72a0d9e1aabb61d599"
+      },
+      {
+        "path": "qa/shots/player-desktop-0-start.png",
+        "sha256": "3890318f498c71936afd540b0663c90ba8e482583ef4ef95329fb95d75e13ccf"
+      },
+      {
+        "path": "qa/shots/player-desktop-1-0.png",
+        "sha256": "92f18be5f8ac35c8ebbd9e8b934092b3ff753255d6b6e8ece9bc32db0eec1d4f"
+      },
+      {
+        "path": "qa/shots/player-desktop-1-1.png",
+        "sha256": "ddad2574a807ed7aeb3f6fb6a18ae39a7b16bf85d9e7f6c58da5ad879f6ce632"
+      },
+      {
+        "path": "qa/shots/player-desktop-1-2.png",
+        "sha256": "7b75b56b0096e7032ca7b854a9cf30dc4771fea715188e72a0d9e1aabb61d599"
+      },
+      {
+        "path": "qa/shots/player-desktop-1-start.png",
+        "sha256": "d1f467a092de8cfaf4b8d30f9f496e4ef9d983fa7121ddc741afd6fd2f6f338e"
+      },
+      {
+        "path": "qa/shots/player-desktop-opening.png",
+        "sha256": "d1f467a092de8cfaf4b8d30f9f496e4ef9d983fa7121ddc741afd6fd2f6f338e"
+      },
+      {
+        "path": "qa/shots/player-phone-0-0.png",
+        "sha256": "bdac64359b9d1874b4e8c13c45fdae1c19d9ee0509549a3e88e86d51ad737256"
+      },
+      {
+        "path": "qa/shots/player-phone-0-1.png",
+        "sha256": "96da090500cfc96c6fc77c4cab25672b1da1d4e179956289260c5c404b788007"
+      },
+      {
+        "path": "qa/shots/player-phone-0-2.png",
+        "sha256": "d3561b53191fab7044dd3c46db00663ff4e4fa2eb432c94a2d04aea70ba67db7"
+      },
+      {
+        "path": "qa/shots/player-phone-0-start.png",
+        "sha256": "aaa175d8b1925bd8c98bb847583b9b0a86d8269c2fb8b89e38cf8bb394dfa603"
+      },
+      {
+        "path": "qa/shots/player-phone-1-0.png",
+        "sha256": "bdac64359b9d1874b4e8c13c45fdae1c19d9ee0509549a3e88e86d51ad737256"
+      },
+      {
+        "path": "qa/shots/player-phone-1-1.png",
+        "sha256": "96da090500cfc96c6fc77c4cab25672b1da1d4e179956289260c5c404b788007"
+      },
+      {
+        "path": "qa/shots/player-phone-1-2.png",
+        "sha256": "d3561b53191fab7044dd3c46db00663ff4e4fa2eb432c94a2d04aea70ba67db7"
+      },
+      {
+        "path": "qa/shots/player-phone-1-start.png",
+        "sha256": "aaa175d8b1925bd8c98bb847583b9b0a86d8269c2fb8b89e38cf8bb394dfa603"
+      },
+      {
+        "path": "qa/shots/player-phone-opening.png",
+        "sha256": "aaa175d8b1925bd8c98bb847583b9b0a86d8269c2fb8b89e38cf8bb394dfa603"
+      },
+      {
+        "path": "qa/shots/player-tablet-0-0.png",
+        "sha256": "255c058efc6383f4da645a2dbc50e47c924252d11a17d296aab2bdbf05fbf785"
+      },
+      {
+        "path": "qa/shots/player-tablet-0-1.png",
+        "sha256": "510ee548d72937ec11a8bdfcc17a6225c7b6b9c47adb9b58e4bca8865b1a4dd9"
+      },
+      {
+        "path": "qa/shots/player-tablet-0-2.png",
+        "sha256": "5af028410da5663aa346614eb4d3c7bfc675030aec8a767715b3f49c80a358ce"
+      },
+      {
+        "path": "qa/shots/player-tablet-0-start.png",
+        "sha256": "83bcb732aa1b2ade950ef837d4eca2e853c9f1e17c16c2910d584717c7e8e7ef"
+      },
+      {
+        "path": "qa/shots/player-tablet-1-0.png",
+        "sha256": "64fb83e3dfe80fa9dc08881eb82967e573c6aeb21e538ba5cbada692df33e0a6"
+      },
+      {
+        "path": "qa/shots/player-tablet-1-1.png",
+        "sha256": "510ee548d72937ec11a8bdfcc17a6225c7b6b9c47adb9b58e4bca8865b1a4dd9"
+      },
+      {
+        "path": "qa/shots/player-tablet-1-2.png",
+        "sha256": "5af028410da5663aa346614eb4d3c7bfc675030aec8a767715b3f49c80a358ce"
+      },
+      {
+        "path": "qa/shots/player-tablet-1-start.png",
+        "sha256": "83bcb732aa1b2ade950ef837d4eca2e853c9f1e17c16c2910d584717c7e8e7ef"
+      },
+      {
+        "path": "qa/shots/player-tablet-opening.png",
+        "sha256": "83bcb732aa1b2ade950ef837d4eca2e853c9f1e17c16c2910d584717c7e8e7ef"
+      }
+    ]
+  }
+}
